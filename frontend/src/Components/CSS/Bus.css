@@ -1,0 +1,56 @@
+.page {
+  padding: 24px;
+  background: #f5f6fa;
+  min-height: 100vh;
+}
+
+h1 { margin-bottom: 16px; }
+
+.card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.full { grid-column: span 3; }
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.stop-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.link {
+  background: none;
+  border: none;
+  color: #6a2df8;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.primary {
+  background: #6a2df8;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+}
